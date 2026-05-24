@@ -41,7 +41,7 @@ public class TestRunner extends AbstractTestNGCucumberTests {
             String jtlPath = "target\\jmeter_results_" + timestamp + ".jtl";
             String htmlReportDir = "target\\HTML_Dashboard_" + timestamp;
 
-            String jmeterPath = "C:\apache-jmeter-5.6.3\bin\jmeter.bat";
+            String jmeterPath = "C:\\apache-jmeter-5.6.3\\bin\\jmeter.bat";
 
             String command = String.format("\"%s\" -n -t %s -l %s -e -o %s",
                     jmeterPath, jmxPath, jtlPath, htmlReportDir);
